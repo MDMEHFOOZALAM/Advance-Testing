@@ -1,0 +1,14 @@
+/app/src/test/java/com/ecommerce/CreateExcel.java
+/app/src/test/java/com/ecommerce/api/ApiClient.java
+/app/src/test/java/com/ecommerce/base/BaseTest.java
+/app/src/test/java/com/ecommerce/listeners/AnnotationTransformer.java
+/app/src/test/java/com/ecommerce/listeners/RetryAnalyzer.java
+/app/src/test/java/com/ecommerce/listeners/TestListener.java
+/app/src/test/java/com/ecommerce/pages/CartPage.java
+/app/src/test/java/com/ecommerce/pages/CheckoutPage.java
+/app/src/test/java/com/ecommerce/pages/LoginPage.java
+/app/src/test/java/com/ecommerce/pages/ProductsPage.java
+/app/src/test/java/com/ecommerce/tests/api/ApiTests.java
+/app/src/test/java/com/ecommerce/tests/ui/AddToCartTest.java
+/app/src/test/java/com/ecommerce/tests/ui/CheckoutTest.java
+/app/src/test/java/com/ecommerce/tests/ui/LoginTest.java

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<!--
+  TestNG Suite Configuration
+  "parallel='tests'" means <test> blocks will run simultaneously
+  "thread-count='2'" limits the execution to 2 threads max at the same time
+-->
+<suite name="E-Commerce Automation Suite" parallel="tests" thread-count="2">
+
+    <!-- Register our Listeners so TestNG knows to use them -->
+    <listeners>
+        <!-- For Extent Reports and Screenshots -->
+        <listener class-name="com.ecommerce.listeners.TestListener" />
+        <!-- For auto-retrying failed tests -->
+        <listener class-name="com.ecommerce.listeners.AnnotationTransformer" />
+    </listeners>
+
+    <!-- UI Test Execution Block -->
+    <test name="UI Tests">
+        <classes>
+            <class name="com.ecommerce.tests.ui.LoginTest" />
+            <class name="com.ecommerce.tests.ui.AddToCartTest" />
+            <class name="com.ecommerce.tests.ui.CheckoutTest" />
+        </classes>
+    </test>
+
+    <!-- API Test Execution Block -->
+    <test name="API Tests">
+        <classes>
+            <class name="com.ecommerce.tests.api.ApiTests" />
+        </classes>
+    </test>
+
+</suite>
